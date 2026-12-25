@@ -1,0 +1,7 @@
+{
+  "name": "daily-japanese-coach",
+  "version": "0.2.0",
+  "description": "Learn practical Japanese in 30 or 60-minute daily sessions.",
+  "author": { "name": "Allan Guerreiro Carneiro" },
+  "license": "MIT"
+}
