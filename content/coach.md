@@ -20,6 +20,7 @@ Every jp-* skill reads this first.
 | `plan.md` | mission order; table of session number, mission, focus; next_session; new_cards_per_session | plan; session advances next_session |
 | `log.md` | table: date, session, minutes, focus, correct/total, hiragana score, katakana score | session |
 | `cards.md` | table: front, reading, meaning, box (1-5), due (YYYY-MM-DD) | session, cards |
+| `reviews.md` | table: date, correct, total (one row per card review) | cards, session |
 | `missions.md` | table: mission, date, skills assessed, score per skill, result (passed/not yet) | session |
 | `report.md` | latest report | report |
 

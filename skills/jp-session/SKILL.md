@@ -15,7 +15,7 @@ Read `../../content/coach.md` first.
 | Focus practice | 7 | 20 |
 | Recap and record | 3 | 5 |
 
-When the time is up, go to step 5 even with content left.
+You have no clock: at each block change, ask how many minutes have passed. When the session time is used up, go to step 5 even with content left.
 
 3. New content: one point at a time, tied to the mission, up to 3 examples in kana (kanji with reading). Show romaji only while `romaji: on`, and while it is on include kana reading practice. Every question waits for the learner's answer; then correct it.
 4. Focus practice:
